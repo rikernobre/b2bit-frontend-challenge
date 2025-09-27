@@ -26,8 +26,6 @@
 
  - **Tailwind CSS:** Framework de estilização utility-first para criar designs de forma rápida e consistente.
 
-        clsx & tailwind-merge: Utilitários para combinar classes de forma inteligente e sem conflitos.
-
  - **CSS Modules / Inline Styles:** Utilizados para estilizações específicas de componentes quando necessário.
 
 ## Arquitetura do Projeto
@@ -50,7 +48,7 @@ Siga os passos abaixo para rodar a aplicação em seu ambiente local:
    ```bash
    git clone https://github.com/rikernobre/b2bit-frontend-challenge.git
 
-2. **Acesse a Pasta do Projeto**
+2. **Acesse a pasta do projeto**
     ```bash
     cd b2bit-frontend-challenge
 
@@ -58,11 +56,11 @@ Siga os passos abaixo para rodar a aplicação em seu ambiente local:
     ```bash
     VITE_USE_MOCKS=true
 
-4. **Instale as Dependências**
+4. **Instale as dependências**
     ```bash
     npm install
 
-5. **Inicie o Servidor Local**
+5. **Inicie o servidor Local**
     ```bash
     npm run dev
 
