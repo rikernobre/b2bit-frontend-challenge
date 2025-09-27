@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { login } from "../services/api";
+import axios from "axios";
 
 const formStyle: React.CSSProperties = {
   display: "flex",
@@ -57,7 +58,14 @@ function LoginForm() {
       localStorage.setItem("auth_token", response.data.tokens.access);
       navigate("/profile");
     } catch (error) {
-      setError(error.response?.data?.message || "Credenciais inválidas");
+      if (axios.isAxiosError(error)) {
+        setError(
+          error.response?.data?.message ||
+            "E-mail ou senha inválidos. Tente novamente."
+        );
+      } else {
+        setError("Ocorreu um erro inesperado. Tente mais tarde.");
+      }
     }
   };
 
